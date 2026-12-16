@@ -1,0 +1,10 @@
+{
+	"appId": "com.samel.app",
+	"appName": "صامل",
+	"webDir": "www",
+	"server": {
+		"url": "https://YOUR-SITE.com",
+		"errorPath": "offline.html"
+	},
+	"packageClassList": []
+}

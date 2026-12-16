@@ -1,0 +1,1 @@
+{"name":"samel-app","version":"1.0.0","private":true,"scripts":{"site":"node set-site.js","sync":"cap sync"},"dependencies":{"@capacitor/android":"^8.7.1","@capacitor/core":"^8.7.1","@capacitor/ios":"^8.7.1"},"devDependencies":{"@capacitor/cli":"^8.7.1"}}
